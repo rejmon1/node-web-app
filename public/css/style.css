@@ -1,0 +1,8 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0;background:#f7f7f7;color:#222}
+.main-nav{background:#333;padding:10px}
+.main-nav a{color:#fff;margin-right:12px;text-decoration:none}
+main{padding:20px}
+.thumb{max-width:100%;height:auto;border:1px solid #ddd;padding:4px;background:#fff}
+.gallery img{width:200px;margin:8px;border:1px solid #ccc;background:#fff}
+form label{display:block;margin-bottom:8px}
+button{background:#0066cc;color:#fff;border:none;padding:8px 12px;cursor:pointer}

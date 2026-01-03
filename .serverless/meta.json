@@ -1,0 +1,66 @@
+{
+  "C:\\Users\\Hubert Baliński\\Desktop\\node-web-app\\serverless.yml": {
+    "versionFramework": "4.29.4",
+    "servicePath": "C:\\Users\\Hubert Baliński\\Desktop\\node-web-app\\serverless.yml",
+    "serviceConfigFileName": "serverless.yml",
+    "service": {
+      "service": "moja-aplikacja-serverless",
+      "provider": {
+        "name": "aws",
+        "runtime": "nodejs14.x",
+        "stage": "dev",
+        "region": "eu-central-1"
+      },
+      "functions": {
+        "app": {
+          "handler": "server.handler",
+          "events": [
+            {
+              "http": {
+                "path": "/",
+                "method": "ANY"
+              }
+            },
+            {
+              "http": {
+                "path": "/{proxy+}",
+                "method": "ANY"
+              }
+            }
+          ]
+        }
+      },
+      "plugins": [
+        "serverless-offline"
+      ],
+      "custom": {
+        "serverless-offline": {
+          "httpPort": 3000,
+          "noPrependStageInUrl": true
+        }
+      }
+    },
+    "provider": {
+      "name": "aws",
+      "runtime": "nodejs14.x",
+      "stage": "dev",
+      "region": "eu-central-1"
+    },
+    "error": {
+      "message": "Command not found",
+      "stack": "Error: Command not found\n    at _CoreRunner.run (file:///C:/Users/Hubert%20Bali%C5%84ski/.serverless/releases/4.29.4/package/dist/sf-core.js:1154:9673)\n    at route (file:///C:/Users/Hubert%20Bali%C5%84ski/.serverless/releases/4.29.4/package/dist/sf-core.js:1665:2861)\n    at async Object.run (file:///C:/Users/Hubert%20Bali%C5%84ski/.serverless/releases/4.29.4/package/dist/sf-core.js:1666:3876)\n    at async run2 (file:///C:/Users/Hubert%20Bali%C5%84ski/.serverless/releases/4.29.4/package/dist/sf-core.js:1666:5030)"
+    },
+    "serviceRawFile": "service: moja-aplikacja-serverless\r\n\r\nprovider:\r\n  name: aws\r\n  runtime: nodejs14.x\r\n  stage: dev\r\n  region: eu-central-1\r\n\r\nfunctions:\r\n  app:\r\n    handler: server.handler\r\n    events:\r\n      - http:\r\n          path: /\r\n          method: ANY\r\n      - http:\r\n          path: /{proxy+}\r\n          method: ANY\r\n\r\nplugins:\r\n  - serverless-offline\r\n\r\ncustom:\r\n  serverless-offline:\r\n    httpPort: 3000\r\n    noPrependStageInUrl: true\r\n",
+    "command": [
+      "offline"
+    ],
+    "options": {
+      "version": true
+    },
+    "serviceProviderAwsCfStackId": null,
+    "serviceProviderAwsCfStackCreated": null,
+    "serviceProviderAwsCfStackUpdated": null,
+    "serviceProviderAwsCfStackStatus": null,
+    "serviceProviderAwsCfStackOutputs": null
+  }
+}

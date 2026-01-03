@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Błąd serwera</h1>
+    <p>Wystąpił błąd po stronie serwera. Spróbuj ponownie później.</p>
+    <% if (error) { %>
+      <pre><%= error.stack %></pre>
+    <% } %>
+    <p><a href="/">Wróć do strony głównej</a></p>
+  </main>
+</body>
+</html>

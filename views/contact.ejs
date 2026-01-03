@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="main-nav">
+    <a href="/">Home</a>
+    <a href="/portfolio">Portfolio</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <main>
+    <h1>Kontakt</h1>
+    <% if (saved) { %>
+      <p>Dziękujemy, <%= name %>! Twoja wiadomość została zapisana:</p>
+      <% if (email) { %>
+        <p>Email: <%= email %></p>
+      <% } %>
+      <blockquote><%= message %></blockquote>
+      <p><a href="/">Wróć na stronę główną</a></p>
+    <% } else { %>
+      <form action="/submit-form" method="post">
+        <label>Imię:<br><input type="text" name="name" required></label><br>
+        <label>Email:<br><input type="email" name="email"></label><br>
+        <label>Wiadomość:<br><textarea name="message" rows="5" required></textarea></label><br>
+        <button type="submit">Wyślij</button>
+      </form>
+    <% } %>
+  </main>
+  <script src="/js/script.js"></script>
+</body>
+</html>
